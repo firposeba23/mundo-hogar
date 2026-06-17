@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mundo Hogar - Tienda de electrodomésticos con los mejores productos para tu hogar. Envíos a todo Uruguay.">
+    <link rel="stylesheet" href="./css/style.css"> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>Mundo Hogar - Tienda de Electrodomésticos</title>
+</head>
+<body>
+    <!-- Cabecera -->
+    <header>
+
+      <div class="encabezado-superior">
+      <img src="./img/Logo/mundo_hogar_logo_1.png" alt="Logo" class="logo">
+      <input type="text" placeholder="Buscar productos...">
+      </div>
+
+      <div>
+      <h1>Tienda de electrodomesticos</h1>
+      <h2>Lo mejor para tu hogar</h2>
+      </div>
+
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Bienvenidos</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/catalogo.html">Catalogo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/galeria.html">Galeria</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/contactos.html">Contactos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+     
+
+    <!-- Contenido -->
+    <main>
+
+       <h2 class="titulos">Lo mas nuevo!</h2>
+
+      <section>
+      
+        <div class="d-none d-md-block">
+          <div class="carousel-inner">
+        
+            <div class="carousel-item active">
+              <div class="row g-3 px-3">
+        
+                <div class="col-12 col-md-3">
+                  <div class="producto">
+                    <img src="./img/Productos/heladera_inteligente.jpg" alt="Heladera Inteligente" loading="lazy">
+                    <h3>Heladera inteligente</h3>
+                    <p class="precio">$45.000</p>
+                    <ul class="lista">
+                      <li>Pantalla tactil inteligente</li>
+                      <li>Control desde el celular</li>
+                      <li>Tecnologia No Frost Inverter</li>
+                    </ul>
+                  </div>
+                </div>
+        
+                <div class="col-12 col-md-3">
+                  <div class="producto">
+                    <img src="./img/Productos/lavasecarropas_samsung.avif" alt="Lavasecarropas" loading="lazy">
+                    <h3>Lavasecarropas Samsung</h3>
+                    <p class="precio">$29.000</p>
+                    <ul class="lista">
+                      <li>Lavado y secado en un solo equipo</li>
+                      <li>Control WiFi con SmartThings</li>
+                      <li>Motor digital inverter</li>
+                    </ul>
+                  </div>
+                </div>
+        
+                <div class="col-12 col-md-3">
+                  <div class="producto">
+                    <img src="./img/Productos/freidora_de_aire.webp" alt="Freidora de aire" loading="lazy">
+                    <h3>Freidora de Aire Smart 6L</h3>
+                    <p class="precio">$5.100</p>
+                    <ul class="lista">
+                      <li>Cocina sin aceite</li>
+                      <li>Pantalla digital</li>
+                      <li>Varias funciones automaticas</li>
+                    </ul>
+                  </div>
+                </div>
+        
+                <div class="col-12 col-md-3">
+                  <div class="producto">
+                    <img src="./img/Productos/microonda_inteligente_lg.webp" alt="Microondas inteligente" loading="lazy">
+                    <h3>Microondas inteligente LG inverter</h3>
+                    <p class="precio">$9.500</p>
+                    <ul class="lista">
+                      <li>Tecnologia inverter</li>
+                      <li>Bajo consumo</li>
+                      <li>Pantalla digital tactil</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      
+      
+  
+    <!-- CAROUSEL MOBILE (se oculta en desktop) -->
+    <div id="carouselMobile" class="carousel slide d-block d-md-none">
+      <div class="carousel-inner">
+    
+        <div class="carousel-item active">
+          <div class="producto mx-3">
+            <img src="./img/Productos/heladera_inteligente.jpg" alt="Heladera Inteligente" loading="lazy">
+            <h3>Heladera inteligente</h3>
+            <p class="precio">$45.000</p>
+            <ul class="lista">
+              <li>Pantalla tactil inteligente</li>
+              <li>Control desde el celular</li>
+              <li>Tecnologia No Frost Inverter</li>
+            </ul>
+          </div>
+        </div>
+    
+        <div class="carousel-item">
+          <div class="producto mx-3">
+            <img src="./img/Productos/lavasecarropas_samsung.avif" alt="Lavasecarropas" loading="lazy">
+            <h3>Lavasecarropas Samsung</h3>
+            <p class="precio">$29.000</p>
+            <ul class="lista">
+              <li>Lavado y secado en un solo equipo</li>
+              <li>Control WiFi con SmartThings</li>
+              <li>Motor digital inverter</li>
+            </ul>
+          </div>
+        </div>
+    
+        <div class="carousel-item">
+          <div class="producto mx-3">
+            <img src="./img/Productos/freidora_de_aire.webp" alt="Freidora de aire" loading="lazy">
+            <h3>Freidora de Aire Smart 6L</h3>
+            <p class="precio">$5.100</p>
+            <ul class="lista">
+              <li>Cocina sin aceite</li>
+              <li>Pantalla digital</li>
+              <li>Varias funciones automaticas</li>
+            </ul>
+          </div>
+        </div>
+    
+        <div class="carousel-item">
+          <div class="producto mx-3">
+            <img src="./img/Productos/microonda_inteligente_lg.webp" alt="Microondas inteligente" loading="lazy">
+            <h3>Microondas inteligente LG inverter</h3>
+            <p class="precio">$9.500</p>
+            <ul class="lista">
+              <li>Tecnologia inverter</li>
+              <li>Bajo consumo</li>
+              <li>Pantalla digital tactil</li>
+            </ul>
+          </div>
+        </div>
+    
+      </div>
+    
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselMobile" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselMobile" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    </section>
+    
+      <h2 class="titulos">Descuentos!</h2>
+      
+      <section>
+      
+        <div class="d-none d-md-block">
+          <div class="carousel-inner">
+
+            <div class="carousel-item active">
+              <div class="row g-3 px-3">
+      
+                <div class="col-12 col-md-3">
+                  <div class="producto">
+                    <img src="./img/Productos/aire_acondicionado.webp" alt="Aire acondicionado" loading="lazy">
+                    <h3>Aire Acondicionado Split</h3>
+                    <p class="precio-anterior">$20.000</p>
+                    <p class="precio">$16.000</p>
+                    <ul class="lista">
+                      <li>Tecnologia inverter</li>
+                      <li>Control desde el celular</li>
+                      <li>Frio y calor</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-3">
+                  <div class="producto">
+                    <img src="./img/Productos/television_smart.jpg" alt="Televisor Smart" loading="lazy">
+                    <h3>Smart TV 55" 4K</h3>
+                    <p class="precio-anterior">$55.000</p>
+                    <p class="precio">$40.000</p>
+                    <ul class="lista">
+                      <li>Resolucion 4K Ultra HD</li>
+                      <li>Compatible con Netflix y YouTube</li>
+                      <li>Control por voz</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-3">
+                  <div class="producto">
+                    <img src="./img/Productos/purificador_de_aire.jpg" alt="Purificador de aire" loading="lazy">
+                    <h3>Purificador de Aire</h3>
+                    <p class="precio-anterior">$12.000</p>
+                    <p class="precio">8.500</p>
+                    <ul class="lista">
+                      <li>Filtro HEPA certificado</li>
+                      <li>Elimina bacterias y virus</li>
+                      <li>Modo silencioso nocturno</li>
+                    </ul>
+                  </div>
+                </div>
+      
+                <div class="col-12 col-md-3">
+                  <div class="producto">
+                    <img src="./img/Productos/ventilador.jpg" alt="Ventilador torre" loading="lazy">
+                    <h3>Ventilador Torre Smart</h3>
+                    <p class="precio-anterior">$7.500</p>
+                    <p class="precio">$5.000</p>
+                    <ul class="lista">
+                      <li>Control remoto incluido</li>
+                      <li>3 velocidades y modo sleep</li>
+                      <li>Oscilacion automatica</li>
+                    </ul>
+                  </div>
+                </div>
+      
+              </div>
+            </div>
+          </div>
+        </div>
+      
+      
+        <!-- CAROUSEL MOBILE -->
+        <div id="carouselMobile2" class="carousel slide d-block d-md-none">
+          <div class="carousel-inner">
+      
+            <div class="carousel-item active">
+              <div class="producto mx-3">
+                <img src="./img/Productos/aire_acondicionado.webp" alt="Aire acondicionado" loading="lazy">
+                    <h3>Aire Acondicionado Split</h3>
+                    <p class="precio-anterior">$20.000</p>
+                    <p class="precio">$16.000</p>
+                    <ul class="lista">
+                      <li>Tecnologia inverter</li>
+                      <li>Control desde el celular</li>
+                      <li>Frio y calor</li>
+                    </ul>
+                  </div>
+                </div>
+      
+            <div class="carousel-item">
+              <div class="producto mx-3">
+                <img src="./img/Productos/television_smart.jpg" alt="Televisor Smart" loading="lazy">
+                    <h3>Smart TV 55" 4K</h3>
+                    <p class="precio-anterior">$55.000</p>
+                    <p class="precio">$40.000</p>
+                    <ul class="lista">
+                      <li>Resolucion 4K Ultra HD</li>
+                      <li>Compatible con Netflix y YouTube</li>
+                      <li>Control por voz</li>
+                    </ul>
+                  </div>
+                </div>
+      
+            <div class="carousel-item">
+              <div class="producto mx-3">
+                <img src="./img/Productos/purificador_de_aire.jpg" alt="Purificador de aire" loading="lazy">
+                    <h3>Purificador de Aire</h3>
+                    <p class="precio-anterior">$12.000</p>
+                    <p class="precio">8.500</p>
+                    <ul class="lista">
+                      <li>Filtro HEPA certificado</li>
+                      <li>Elimina bacterias y virus</li>
+                      <li>Modo silencioso nocturno</li>
+                    </ul>
+                  </div>
+                </div>
+      
+            <div class="carousel-item">
+              <div class="producto mx-3">
+                <img src="./img/Productos/ventilador.jpg" alt="Ventilador torre" loading="lazy">
+                <h3>Ventilador Torre Smart</h3>
+                <p class="precio-anterior">$7.500</p>
+                <p class="precio">$5.000</p>
+                <ul class="lista">
+                  <li>Control remoto incluido</li>
+                  <li>3 velocidades y modo sleep</li>
+                  <li>Oscilacion automatica</li>
+                </ul>
+              </div>
+            </div>
+      
+          </div>
+      
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselMobile2" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselMobile2" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+
+        </div>
+      
+      </section>
+
+      <h2 class="titulos">Mas vendido!</h2>
+      
+      <section>
+      
+        <div class="d-none d-md-block">
+          <div class="carousel-inner">
+
+            <div class="carousel-item active">
+              <div class="row g-3 px-3">
+                
+              <div class="col-12 col-md-3">
+              <div class="producto">
+                <img src="./img/Productos/licuadora_smart.jpg" alt="Licuadora" loading="lazy">
+                <h3>Licuadora Smart 1200W</h3>
+                <p class="precio">$8.500</p>
+                <ul class="lista">
+                  <li>6 velocidades y pulso</li>
+                  <li>Vaso de vidrio templado</li>
+                  <li>Motor silencioso</li>
+                </ul>
+              </div>
+             </div>
+
+                <div class="col-12 col-md-3">
+                  <div class="producto">
+                <img src="./img/Productos/plancha_a_vapor.jpg" alt="Plancha a vapor" loading="lazy">
+                <h3>Plancha a Vapor 2400W</h3>
+                <p class="precio">$6.500</p>
+                <ul class="lista">
+                  <li>Suela de ceramica antiadherente</li>
+                  <li>Golpe de vapor extra</li>
+                  <li>Apagado automatico de seguridad</li>
+                </ul>
+              </div>
+                </div>
+
+                <div class="col-12 col-md-3">
+                 <div class="producto">
+              <img src="./img/Productos/enfriador_de_vinos.webp" alt="Enfriador de vinos" loading="lazy">
+              <h3>Enfriador de Vinos 18 Botellas</h3>
+              <p class="precio">$35.000</p>
+              <ul class="lista">
+                <li>Temperatura regulable 5-18°C</li>
+                <li>Luz LED interior suave</li>
+                <li>Silencioso y sin vibraciones</li>
+              </ul>
+            </div>
+            </div>
+      
+                <div class="col-12 col-md-3">
+                  <div class="producto">
+                    <img src="./img/Productos/caloventor_ceramico.webp" alt="Caloventor" loading="lazy">
+                    <h3>Caloventor Ceramico 2000W</h3>
+                    <p class="precio">$7.500</p>
+                    <ul class="lista">
+                      <li>Calor instantaneo</li>
+                      <li>Termostato regulable</li>
+                      <li>Apagado automatico de seguridad</li>
+                    </ul>
+                  </div>
+                </div>
+      
+              </div>
+            </div>
+          </div>
+        </div>
+      
+      
+        <!-- CAROUSEL MOBILE -->
+        <div id="carouselMobile3" class="carousel slide d-block d-md-none">
+          <div class="carousel-inner">
+      
+           <div class="carousel-item active">
+              <div class="producto mx-3">
+                <img src="./img/Productos/licuadora_smart.jpg" alt="Licuadora" loading="lazy">
+                <h3>Licuadora Smart 1200W</h3>
+                <p class="precio">$8.500</p>
+                <ul class="lista">
+                  <li>6 velocidades y pulso</li>
+                  <li>Vaso de vidrio templado</li>
+                  <li>Motor silencioso</li>
+                </ul>
+              </div>
+             </div>
+      
+            <div class="carousel-item">
+              <div class="producto mx-3">
+                <img src="./img/Productos/plancha_a_vapor.jpg" alt="Plancha a vapor" loading="lazy">
+                <h3>Plancha a Vapor 2400W</h3>
+                <p class="precio">$6.500</p>
+                <ul class="lista">
+                  <li>Suela de ceramica antiadherente</li>
+                  <li>Golpe de vapor extra</li>
+                  <li>Apagado automatico de seguridad</li>
+                </ul>
+              </div>
+                </div>
+      
+            <div class="carousel-item">
+                 <div class="producto mx-2">
+              <img src="./img/Productos/enfriador_de_vinos.webp" alt="Enfriador de vinos" loading="lazy">
+              <h3>Enfriador de Vinos 18 Botellas</h3>
+              <p class="precio">$35.000</p>
+              <ul class="lista">
+                <li>Temperatura regulable 5-18°C</li>
+                <li>Luz LED interior suave</li>
+                <li>Silencioso y sin vibraciones</li>
+              </ul>
+            </div>
+            </div>
+      
+            <div class="carousel-item">
+              <div class="producto mx-3">
+                    <img src="./img/Productos/caloventor_ceramico.webp" alt="Caloventor" loading="lazy">
+                    <h3>Caloventor Ceramico 2000W</h3>
+                    <p class="precio">$7.500</p>
+                    <ul class="lista">
+                      <li>Calor instantaneo</li>
+                      <li>Termostato regulable</li>
+                      <li>Apagado automatico de seguridad</li>
+                    </ul>
+                  </div>
+                </div>
+         
+          </div>
+      
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselMobile3" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselMobile3" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+
+        </div>
+      
+      </section>
+
+      <section>
+      
+        <section class="beneficios nosotros-valores">
+        
+          <div class="beneficio valor-card">
+            <img class="logo" src="./img/Envios.png" alt="Envíos" loading="lazy">
+            <h3>Envíos a todo Uruguay</h3>
+            <p>Entregas rápidas y seguras en todo el país.</p>
+          </div>
+        
+          <div class="beneficio valor-card">
+            <img class="logo" src="./img/pagos.png" alt="Pagos Seguros" loading="lazy">
+            <h3>Pagos seguros</h3>
+            <p>Múltiples medios de pago para tu comodidad.</p>
+          </div>
+        
+          <div class="beneficio valor-card">
+            <img class="logo" src="./img/garantia_oficial.png" alt="Garantia Oficial" loading="lazy">
+            <h3>Garantía oficial</h3>
+            <p>Todos nuestros productos cuentan con garantía.</p>
+          </div>
+        
+          <div class="beneficio valor-card">
+            <img class="logo" src="./img/atencion_personalizada.png" alt="Atencion Personalizada" loading="lazy">
+            <h3>Atención personalizada</h3>
+            <p>Te asesoramos antes y después de tu compra.</p>
+          </div>
+            
+
+        </section>
+      
+      
+      </section>
+ 
+    </main>
+
+    <!-- Pie de pagina -->
+    
+
+      <footer>
+  <div class="footer-contenido">
+    
+    <div class="footer-logo">
+      <img src=".//img/Logo/logo_2.png" alt="Logo Mundo Hogar">
+      <p>Todo lo que tu hogar necesita,<br>en un solo lugar.</p>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-info">
+      <div class="footer-contacto">
+        <h4>CONTACTO</h4>
+        <p>✉ contacto@mundohogar.com</p>
+      </div>
+      <div class="footer-redes">
+        <h4>REDES</h4>
+        <div class="footer-iconos">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-derechos">
+      <p>Todos los derechos reservados</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Mundo Hogar</p>
+  </div>
+</footer>
+      
+
+   
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
