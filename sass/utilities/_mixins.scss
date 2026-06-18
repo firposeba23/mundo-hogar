@@ -1,0 +1,27 @@
+@use 'variables' as *;
+
+// MIXINS
+
+@mixin flex-center($direction: row, $justi: center, $align: center){
+    display: flex;
+    flex-direction: $direction;
+    justify-content: $justi;
+    align-items: $align;
+}
+
+@mixin hover-card {
+    border: 2px solid $color-secundario;
+    box-shadow: $sombra-suave;
+}
+
+@mixin card-base($radius: $border-radius-base) {
+    background-color: white;
+    border-radius: $radius;
+    box-shadow: $sombra-card;
+}
+
+@mixin mobile {
+    @media (max-width: 768px) {
+        @content;
+    }
+}

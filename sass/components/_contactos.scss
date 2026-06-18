@@ -1,0 +1,93 @@
+@use '../utilities/mixins' as *;
+@use '../utilities/variables' as *;
+
+.contactos{
+   
+    padding:15px;
+    border-radius:10px;
+    color: bisque;
+    font-size: x-small;
+ }
+
+ fieldset {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+}
+
+.main-contacto{
+    @include flex-center(column,center ,center );
+    padding: 20px;
+
+}
+
+form{
+    width: 80%;
+}
+
+legend {
+    text-align: center;
+    padding: 13px;
+    background-color: #a4afbb;
+    color:$color-primario;
+    border-radius: $border-radius-small;
+    border: 1px solid $color-primario;
+    width: 100%;
+    margin-bottom: 15px;
+    font-weight: bold;        
+    font-size: 18px;          
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    letter-spacing: 1px;
+}
+
+#form_name, #form_correoelectronico{
+    border-radius: $border-radius-small;
+    border: 1px solid $color-primario;
+}
+
+main form textarea{
+    text-align: center;
+    margin: 5px;
+}
+
+main form button{
+    padding:15px;
+    border:none;
+    background-color: #a4afbb;
+    color:$color-primario;
+    cursor:pointer;
+    border-radius: $border-radius-small;
+    border: 1px solid $color-primario;
+}
+
+main form button:hover{
+    background-color: $color-primario;
+    color: white;
+    box-shadow: 1px 1px 4px black;
+    cursor: pointer;
+}
+
+.whatsapp{
+    text-align: center;
+    margin-top: 50px;
+    text-decoration: none;
+    background-color:#25D366;
+    width: 270px;
+    padding: 10px;
+    border-radius: $border-radius-small;
+    color: white;
+    cursor: pointer;
+    box-shadow: 1px 1px 4px black;
+}
+
+.whatsapp:hover{
+    background-color: white;
+    color: #25D366;
+    border: 2px solid #25D366;
+}
+
+.whatsapp:hover a{
+    color: #25D366;
+}
