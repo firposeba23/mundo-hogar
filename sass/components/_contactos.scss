@@ -27,24 +27,27 @@ form{
     width: 80%;
 }
 
+%campo-borde {
+    border-radius: $border-radius-small;
+    border: 1px solid $color-primario;
+}
+
 legend {
     text-align: center;
     padding: 13px;
     background-color: #a4afbb;
     color:$color-primario;
-    border-radius: $border-radius-small;
-    border: 1px solid $color-primario;
+    @extend %campo-borde;
     width: 100%;
     margin-bottom: 15px;
-    font-weight: bold;        
-    font-size: 18px;          
+    font-weight: bold;
+    font-size: 18px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.2);
     letter-spacing: 1px;
 }
 
 #form_name, #form_correoelectronico{
-    border-radius: $border-radius-small;
-    border: 1px solid $color-primario;
+    @extend %campo-borde;
 }
 
 main form textarea{

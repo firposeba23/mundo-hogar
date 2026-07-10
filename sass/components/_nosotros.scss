@@ -27,6 +27,7 @@
     font-weight: 700;
     color: $color-primario;
     margin-bottom: 12px;
+    font-family: $font-secciones;
 }
 
 .nosotros-divisor {
@@ -84,6 +85,13 @@
     color: $color-texto-suave;
     font-size: 14px;
     line-height: 1.5;
+}
+
+@include tablet {
+    .valor-card {
+        flex: 0 0 calc(50% - 24px);
+        max-width: calc(50% - 24px);
+    }
 }
 
 @include mobile {
